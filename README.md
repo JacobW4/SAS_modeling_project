@@ -20,19 +20,19 @@ Predicting college graduation rates and public/private control from IPEDS 2023 d
 
 **Q1: Graduation rate**
 
-| Model | RMSE (pts) | R² |
-| --- | --- | --- |
-| **Random Forest** | **7.86** | **0.775** |
-| Linear Regression | 8.04 | 0.764 |
-| Regression Tree | 10.00 | 0.635 |
+| Model | RMSE (pts) | MAE (pts) | R² | Train R² |
+| --- | --- | --- | --- | --- |
+| **Random Forest** | **7.86** | **6.04** | **0.775** | 0.872 |
+| Linear Regression | 8.04 | 6.06 | 0.764 | 0.781 |
+| Regression Tree | 10.00 | 7.68 | 0.635 | 0.753 |
 
 **Q2: Public vs. private**
 
-| Model | AUC | Misclassification |
-| --- | --- | --- |
-| **Random Forest** | **0.993** | **3.8%** |
-| Logistic Regression | 0.964 | 6.6% |
-| Classification Tree | 0.962 | 7.4% |
+| Model | AUC | Misclassification | Sensitivity | Specificity | Train AUC |
+| --- | --- | --- | --- | --- | --- |
+| **Random Forest** | **0.993** | **3.8%** | **0.932** | **0.977** | 0.999 |
+| Logistic Regression | 0.964 | 6.6% | 0.919 | 0.942 | 0.973 |
+| Classification Tree | 0.962 | 7.4% | 0.888 | 0.945 | 0.991 |
 
 See the write-up for the metric choices, the important variables, the leakage decisions and the interpretation.
 
