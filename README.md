@@ -51,4 +51,4 @@ The SAS file runs top to bottom in numbered steps:
 ## How to run
 
 1. Point the `libname IPEDS23` statement at your IPEDS23 library.
-2. Run `DSC532_Regression_Project.sas` from top to bottom. Each step depends on the ones before it.
+2. Run `DSC532_Regression_Project.sas` from top to bottom. 
